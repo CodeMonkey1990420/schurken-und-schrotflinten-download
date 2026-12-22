@@ -28,7 +28,7 @@ Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der Zip-Datei.
 
 ## Stand
 
-Version 1.1: Alle Bosse haben 3 bis 4 Formen mit je mindestens 5 Angriffen, die Gegner bewegen sich wendiger, und jeder
+Version 1.2: Doppelsprung und Dash, Mitspieler mit E wiederbeleben, „Spiel beenden“ im Escape-Menü. Seit 1.1: Alle Bosse haben 3 bis 4 Formen mit je mindestens 5 Angriffen, die Gegner bewegen sich wendiger, und jeder
 Treffer ist zu sehen und zu hören. Dazu wie bisher: Kampagne mit 10 Kapiteln und 10 Bossen, Boss Run mit mythischer Beute, 4 Klassen mit 12 Zweigen und
 96 Fähigkeiten, 3 Schwierigkeitsgrade, Koop für 1–4 Spieler.
 
