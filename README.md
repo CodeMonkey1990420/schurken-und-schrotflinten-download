@@ -1,0 +1,34 @@
+# Schurken & Schrotflinten – Download
+
+Ein Looter Shooter im Comic-Märchenlook für 1–4 Spieler. Oma Hildegard (82) leitet eine Rollenspielrunde und findet,
+dass ins Mittelalter Schrotflinten gehören. Baron Bürokratius hat den W20 des Schicksals gestohlen – holt ihn zurück.
+
+## Herunterladen
+
+**[➜ Neueste Version herunterladen](https://github.com/CodeMonkey1990420/schurken-und-schrotflinten-download/releases/latest)**
+(unter „Assets“ die Datei `SchurkenUndSchrotflinten-…-Windows.zip` anklicken)
+
+Nur für Windows (64 Bit).
+
+## Starten
+
+1. Die Zip-Datei komplett entpacken (Rechtsklick → „Alle extrahieren“).
+2. `SchurkenUndSchrotflinten.exe` im entpackten Ordner starten.
+3. Zeigt Windows „Der Computer wurde durch Windows geschützt“: **Weitere Informationen → Trotzdem ausführen**
+   (das Spiel ist nicht signiert).
+4. Fragt die Windows-Firewall: **Zugriff zulassen**.
+
+## Zusammen online spielen
+
+- **Gastgeber:** Reiter „Mitspieler“ → „Online-Runde eröffnen“ → Code weitergeben.
+- **Mitspieler:** Reiter „Mitspieler“ → Code eintippen → „Beitreten“. Geht auch mitten im Kapitel.
+
+Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es auch direkt über die IP.
+Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der Zip-Datei.
+
+## Stand
+
+Version 1.0: Kampagne mit 10 Kapiteln und 10 Bossen, Boss Run mit mythischer Beute, 4 Klassen mit 12 Zweigen und
+96 Fähigkeiten, 3 Schwierigkeitsgrade, Koop für 1–4 Spieler.
+
+Fremde Modelle, Klänge und Musik: CC0. Schriften: SIL Open Font License. Liste in `QUELLEN.md` in der Zip-Datei.
