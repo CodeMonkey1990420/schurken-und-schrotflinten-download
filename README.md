@@ -28,8 +28,8 @@ Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der Zip-Datei.
 
 ## Stand
 
-Version 1.3: Massenverkauf nach Seltenheit, Drag and Drop im Inventar, drei neue Schwierigkeitsgrade. Seit 1.2: Doppelsprung und Dash, Mitspieler mit E wiederbeleben, „Spiel beenden“ im Escape-Menü. Seit 1.1: Alle Bosse haben 3 bis 4 Formen mit je mindestens 5 Angriffen, die Gegner bewegen sich wendiger, und jeder
-Treffer ist zu sehen und zu hören. Dazu wie bisher: Kampagne mit 10 Kapiteln und 10 Bossen, Boss Run mit mythischer Beute, 4 Klassen mit 12 Zweigen und
+Version 1.4: Kapitel 11 bis 20 mit zehn neuen Bossen, Boss Run mit 20 Runden. Seit 1.3: Massenverkauf nach Seltenheit, Drag and Drop im Inventar, drei neue Schwierigkeitsgrade. Seit 1.2: Doppelsprung und Dash, Mitspieler mit E wiederbeleben, „Spiel beenden“ im Escape-Menü. Seit 1.1: Alle Bosse haben 3 bis 4 Formen mit je mindestens 5 Angriffen, die Gegner bewegen sich wendiger, und jeder
+Treffer ist zu sehen und zu hören. Dazu: Kampagne mit 20 Kapiteln und 20 Bossen, Boss Run mit mythischer Beute, 4 Klassen mit 12 Zweigen und
 96 Fähigkeiten, 6 Schwierigkeitsgrade, Koop für 1–4 Spieler.
 
 Fremde Modelle, Klänge und Musik: CC0. Schriften: SIL Open Font License. Liste in `QUELLEN.md` in der Zip-Datei.
